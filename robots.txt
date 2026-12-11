@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://blueserviceautomacao.com.br/sitemap.xml
